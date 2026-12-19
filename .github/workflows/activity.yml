@@ -1,0 +1,29 @@
+name: Update contribution charts
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    if: github.repository == 'ygorxwzs-ui/ygorxwzs-ui' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Read the public calendar and draw both languages
+        run: python3 .github/activity.py
+      - name: Save updated charts
+        run: |
+          git add -- assets/activity-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution charts"
+          git push
