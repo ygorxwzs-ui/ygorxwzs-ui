@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" font-family="Arial, sans-serif" fill="#191819">
-<title>1 jan – 19 dez 2026: 30 contribuições, 11 dias ativos</title><desc>jan 1, fev 0, mar 0, abr 0, mai 0, jun 4, jul 0, ago 0, set 6, out 2, nov 11, dez 6</desc>
+<title>1 jan – 22 dez 2026: 112 contribuições, 19 dias ativos</title><desc>jan 1, fev 0, mar 0, abr 0, mai 0, jun 4, jul 0, ago 0, set 6, out 2, nov 21, dez 78</desc>
 <rect width="100%" height="100%" fill="#f2f0e9"/>
-<text x="32" y="50" font-size="21">1 jan – 19 dez 2026</text>
-<text x="27" y="155" font-size="112" font-weight="bold" letter-spacing="-5">30<tspan fill="#d60a34">.</tspan></text>
+<text x="32" y="50" font-size="21">1 jan – 22 dez 2026</text>
+<text x="27" y="153" font-size="106" font-weight="bold" letter-spacing="-5">112<tspan fill="#d60a34">.</tspan></text>
 <text x="32" y="199" font-size="24">contribuições</text>
-<text x="32" y="231" font-size="24">11 dias ativos</text>
+<text x="32" y="231" font-size="24">19 dias ativos</text>
 <path d="M330 24V246" stroke="#c2bdbb"/>
 <g transform="translate(380 193)" text-anchor="middle" font-size="19">
 <text y="41">jan</text>
-<path fill="#910220" d="M-19 -7l11 7v-13l-11 -7Z"/>
-<path fill="#df062e" d="M-8 0h27v-13H-8Z"/>
-<text y="-27" font-size="22" font-weight="bold">1</text>
-<path fill="#ff5967" d="M-19 -20h27l11 7h-27Z"/></g>
+<path fill="#910220" d="M-19 -7l11 7v-5l-11 -7Z"/>
+<path fill="#df062e" d="M-8 0h27v-5H-8Z"/>
+<text y="-19" font-size="22" font-weight="bold">1</text>
+<path fill="#ff5967" d="M-19 -12h27l11 7h-27Z"/></g>
 <g transform="translate(430 193)" text-anchor="middle" font-size="19">
 <text y="41">fev</text>
 <path fill="#cecac6" d="M-19 -14h27l11 7h-27Z"/></g>
@@ -26,13 +26,10 @@
 <path fill="#cecac6" d="M-19 -14h27l11 7h-27Z"/></g>
 <g transform="translate(630 193)" text-anchor="middle" font-size="19">
 <text y="41">jun</text>
-<path fill="#910220" d="M-19 -7l11 7v-52l-11 -7Z"/>
-<path fill="#df062e" d="M-8 0h27v-52H-8Z"/>
-<text y="-66" font-size="22" font-weight="bold">4</text>
-<path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -33l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -46l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path fill="#ff5967" d="M-19 -59h27l11 7h-27Z"/></g>
+<path fill="#910220" d="M-19 -7l11 7v-7l-11 -7Z"/>
+<path fill="#df062e" d="M-8 0h27v-7H-8Z"/>
+<text y="-21" font-size="22" font-weight="bold">4</text>
+<path fill="#ff5967" d="M-19 -14h27l11 7h-27Z"/></g>
 <g transform="translate(680 193)" text-anchor="middle" font-size="19">
 <text y="41">jul</text>
 <path fill="#cecac6" d="M-19 -14h27l11 7h-27Z"/></g>
@@ -41,27 +38,29 @@
 <path fill="#cecac6" d="M-19 -14h27l11 7h-27Z"/></g>
 <g transform="translate(780 193)" text-anchor="middle" font-size="19">
 <text y="41">set</text>
-<path fill="#910220" d="M-19 -7l11 7v-78l-11 -7Z"/>
-<path fill="#df062e" d="M-8 0h27v-78H-8Z"/>
-<text y="-92" font-size="22" font-weight="bold">6</text>
-<path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -33l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -46l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -59l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -72l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path fill="#ff5967" d="M-19 -85h27l11 7h-27Z"/></g>
+<path fill="#910220" d="M-19 -7l11 7v-11l-11 -7Z"/>
+<path fill="#df062e" d="M-8 0h27v-11H-8Z"/>
+<text y="-25" font-size="22" font-weight="bold">6</text>
+<path fill="#ff5967" d="M-19 -18h27l11 7h-27Z"/></g>
 <g transform="translate(830 193)" text-anchor="middle" font-size="19">
 <text y="41">out</text>
-<path fill="#910220" d="M-19 -7l11 7v-26l-11 -7Z"/>
-<path fill="#df062e" d="M-8 0h27v-26H-8Z"/>
-<text y="-40" font-size="22" font-weight="bold">2</text>
-<path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path fill="#ff5967" d="M-19 -33h27l11 7h-27Z"/></g>
+<path fill="#910220" d="M-19 -7l11 7v-5l-11 -7Z"/>
+<path fill="#df062e" d="M-8 0h27v-5H-8Z"/>
+<text y="-19" font-size="22" font-weight="bold">2</text>
+<path fill="#ff5967" d="M-19 -12h27l11 7h-27Z"/></g>
 <g transform="translate(880 193)" text-anchor="middle" font-size="19">
 <text y="41">nov</text>
+<path fill="#910220" d="M-19 -7l11 7v-38l-11 -7Z"/>
+<path fill="#df062e" d="M-8 0h27v-38H-8Z"/>
+<text y="-52" font-size="22" font-weight="bold">21</text>
+<path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
+<path d="M-19 -33l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
+<path fill="#ff5967" d="M-19 -45h27l11 7h-27Z"/></g>
+<g transform="translate(930 193)" text-anchor="middle" font-size="19">
+<text y="41">dez</text>
 <path fill="#910220" d="M-19 -7l11 7v-143l-11 -7Z"/>
 <path fill="#df062e" d="M-8 0h27v-143H-8Z"/>
-<text y="-157" font-size="22" font-weight="bold">11</text>
+<text y="-157" font-size="22" font-weight="bold">78</text>
 <path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
 <path d="M-19 -33l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
 <path d="M-19 -46l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
@@ -73,15 +72,4 @@
 <path d="M-19 -124l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
 <path d="M-19 -137l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
 <path fill="#ff5967" d="M-19 -150h27l11 7h-27Z"/></g>
-<g transform="translate(930 193)" text-anchor="middle" font-size="19">
-<text y="41">dez</text>
-<path fill="#910220" d="M-19 -7l11 7v-78l-11 -7Z"/>
-<path fill="#df062e" d="M-8 0h27v-78H-8Z"/>
-<text y="-92" font-size="22" font-weight="bold">6</text>
-<path d="M-19 -20l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -33l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -46l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -59l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path d="M-19 -72l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>
-<path fill="#ff5967" d="M-19 -85h27l11 7h-27Z"/></g>
 </svg>

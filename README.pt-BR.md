@@ -75,7 +75,7 @@ Quando um teste falha, você pode compartilhar as linhas relevantes do log no mo
   </picture>
 </a>
 
-<sub>[Calendário público do GitHub](https://github.com/ygorxwzs-ui?tab=overview#js-contribution-activity-description) · [Automação diária](.github/workflows/activity.yml)</sub>
+<sub>[Calendário público do GitHub](https://github.com/ygorxwzs-ui?tab=overview#js-contribution-activity-description) · [Código do gráfico](api/activity.py)</sub>
 
 ---
 

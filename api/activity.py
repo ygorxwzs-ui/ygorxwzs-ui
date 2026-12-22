@@ -2,12 +2,16 @@
 
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
+from http.client import HTTPException
+from http.server import BaseHTTPRequestHandler
 from pathlib import Path
 import re
+from urllib.parse import urlsplit, parse_qs
 from urllib.request import Request, urlopen
 
 URL = "https://github.com/users/ygorxwzs-ui/contributions"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
+VIEWS = ("en", "pt", "en-mobile", "pt-mobile")
 
 
 class Calendar(HTMLParser):
@@ -43,7 +47,7 @@ def summarize(html, today):
     calendar.feed(html)
     calendar.close()
     end = max(calendar.cells.values())
-    if end != today:
+    if not today - timedelta(days=1) <= end <= today:
         raise ValueError(f"Unexpected calendar date: {end}")
     start = date(end.year if end.month == 12 else end.year - 1, end.month % 12 + 1, 1)
     months = [0] * 12
@@ -91,7 +95,7 @@ def chart(start, end, months, active, pt, mobile):
     else:
         svg += [
             f'<text x="32" y="50" font-size="21">{period}</text>',
-            f'<text x="27" y="155" font-size="{min(112, 440 // len(str(total)))}" font-weight="bold" letter-spacing="-5">{total}<tspan fill="#d60a34">.</tspan></text>',
+            f'<text x="27" y="153" font-size="{min(106, 440 // len(str(total)))}" font-weight="bold" letter-spacing="-5">{total}<tspan fill="#d60a34">.</tspan></text>',
             f'<text x="32" y="199" font-size="24">{unit}</text>',
             f'<text x="32" y="231" font-size="24">{active} {days}</text>',
             '<path d="M330 24V246" stroke="#c2bdbb"/>',
@@ -108,21 +112,64 @@ def chart(start, end, months, active, pt, mobile):
                 f'<path fill="#df062e" d="M-8 0h27v-{height}H-8Z"/>',
                 f'<text y="{-height - 14}" font-size="{min(22, 72 // len(str(n)))}" font-weight="bold">{n}</text>',
             ]
-            if peak <= 11:
-                for level in range(1, n):
-                    svg.append(f'<path d="M-19 {-level * 13 - 7}l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>')
+            for y in range(13, height - 3, 13):
+                svg.append(f'<path d="M-19 {-y - 7}l11 7h27" fill="none" stroke="#f2f0e9" stroke-width="1.6"/>')
         color = "#ff5967" if n else "#cecac6"
         svg.append(f'<path fill="{color}" d="M-19 {top - base - 7}h27l11 7h-27Z"/></g>')
     return "\n".join(svg + ["</svg>", ""])
 
 
-if __name__ == "__main__":
+def load_calendar():
     request = Request(URL, headers={"Accept-Language": "en-US"})
-    with urlopen(request, timeout=25) as response:
-        data = summarize(response.read().decode("utf-8"), datetime.now(timezone.utc).date())
+    with urlopen(request, timeout=8) as response:
+        return summarize(response.read().decode("utf-8"), datetime.now(timezone.utc).date())
+
+
+def render(data, view):
+    return chart(*data, pt=view.startswith("pt"), mobile=view.endswith("-mobile")).encode()
+
+
+# A warm instance can recover a newer calendar than the bundled snapshot.
+last_good = None
+
+
+class handler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        global last_good
+        views = parse_qs(urlsplit(self.path).query).get("view")
+        if not views or len(views) != 1 or views[0] not in VIEWS:
+            self.send_error(404)
+            return
+        view = views[0]
+        try:
+            data = load_calendar()
+        except (OSError, HTTPException, ValueError, KeyError) as error:
+            print(f"Calendar unavailable: {error}")
+            source = "memory" if last_good else "snapshot"
+            body = (render(last_good, view) if last_good else
+                    (ASSETS / f"activity-{view}.svg").read_bytes())
+        else:
+            last_good = data
+            source = "calendar"
+            body = render(data, view)
+
+        ttl = 1800 if source == "calendar" else 60
+        self.send_response(200)
+        self.send_header("Content-Type", "image/svg+xml; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "public, max-age=300" if source == "calendar" else "public, max-age=60")
+        self.send_header("Vercel-CDN-Cache-Control", f"public, s-maxage={ttl}, stale-while-revalidate=60")
+        self.send_header("X-Chart-Source", source)
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(body)
+
+    do_HEAD = do_GET
+
+
+if __name__ == "__main__":
+    data = load_calendar()
     start, end, months, active = data
     print(f"{start} to {end}: {sum(months)} contributions on {active} days. Monthly: {months}")
-    for lang in ("en", "pt"):
-        for size in ("", "-mobile"):
-            path = ASSETS / f"activity-{lang}{size}.svg"
-            path.write_text(chart(*data, pt=lang == "pt", mobile=bool(size)), encoding="utf-8")
+    for view in VIEWS:
+        (ASSETS / f"activity-{view}.svg").write_bytes(render(data, view))

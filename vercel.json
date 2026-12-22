@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/activity.py": { "includeFiles": "assets/activity-*.svg" }
+  },
+  "rewrites": [
+    { "source": "/activity/:view.svg", "destination": "/api/activity?view=:view" }
+  ]
+}

@@ -75,7 +75,7 @@ When a test fails, share the relevant log lines in **Plan**. The agent can discu
   </picture>
 </a>
 
-<sub>[Public GitHub calendar](https://github.com/ygorxwzs-ui?tab=overview#js-contribution-activity-description) · [Daily update workflow](.github/workflows/activity.yml)</sub>
+<sub>[Public GitHub calendar](https://github.com/ygorxwzs-ui?tab=overview#js-contribution-activity-description) · [Chart source](api/activity.py)</sub>
 
 ---
 
