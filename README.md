@@ -1,7 +1,7 @@
 <a href="https://ygorfolio.vercel.app/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/cover-mobile.jpg">
-    <img src="assets/cover.jpg" width="100%" alt="Ygor Barbosa, front-end developer and web designer. Open my portfolio.">
+    <img src="assets/cover.jpg" width="100%" alt="Ygor Barbosa, full-stack and open-source developer. Open my portfolio.">
   </picture>
 </a>
 
@@ -14,9 +14,9 @@
   <img src="assets/lucide/languages.svg" width="15" alt=""> <a href="README.pt-BR.md" lang="pt-BR">Ler em português</a>
 </p>
 
-I design interactive websites and build Windows tools for developers.
+I build **full-stack web apps**, from interface design to the APIs behind them. I also make open-source tools like [ShipCheck](https://github.com/ygorxwzs-ui/shipcheck), a CLI for reviewing apps before launch.
 
-The **Y** on the cover starts as two strokes. I draw them with Bézier curves, turn them into a mesh in **Three.js** and use a **GLSL shader** for the reflections.
+In Skemora, two 3D diagrams with different spacing used to share the same URL. [My fix](https://github.com/kaushikharsh99/skemora/pull/147) preserves the spacing when someone opens your link.
 
 ## Technologies
 
@@ -55,7 +55,7 @@ In my test, `scan` flagged `portfolio.bak` alongside `draft.tmp`. One line in `w
 | [Portfolio](https://ygorfolio.vercel.app/) | [Donington 1993](https://ygorfolio.vercel.app/prototipos/donington/) |
 | :--- | :--- |
 | [![The 3D signature in wireframe mode](assets/portfolio.jpg)](https://ygorfolio.vercel.app/) | [![Senna’s face appearing through his helmet](assets/donington.jpg)](https://ygorfolio.vercel.app/prototipos/donington/) |
-| **Three.js · GLSL**<br>Turn on **Ver construção** and rotate my signature in wireframe mode. | **SVG · Scroll**<br>Trace Senna’s first lap around Donington Park as you scroll. An unofficial study. |
+| **Three.js · GLSL**<br>I drew the **Y** above with Bézier curves. Turn on **Ver construção** to rotate the wireframe. | **SVG · Scroll**<br>Trace Senna’s first lap around Donington Park as you scroll. An unofficial study. |
 
 ## Crimtane
 

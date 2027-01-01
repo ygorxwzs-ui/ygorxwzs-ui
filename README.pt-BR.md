@@ -1,7 +1,7 @@
 <a href="https://ygorfolio.vercel.app/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/cover-mobile.jpg">
-    <img src="assets/cover.jpg" width="100%" alt="Ygor Barbosa, desenvolvedor front-end e web designer. Abrir meu portfólio.">
+    <img src="assets/cover.jpg" width="100%" alt="Ygor Barbosa, desenvolvedor full stack e open source. Abrir meu portfólio.">
   </picture>
 </a>
 
@@ -14,9 +14,9 @@
   <img src="assets/lucide/languages.svg" width="15" alt=""> <a href="README.md" lang="en">Read in English</a>
 </p>
 
-Crio sites interativos e desenvolvo ferramentas para quem programa no Windows.
+Sou **desenvolvedor full stack**. Desenho interfaces, desenvolvo APIs e crio ferramentas open source como o [ShipCheck](https://github.com/ygorxwzs-ui/shipcheck), uma CLI para revisar aplicações antes do lançamento.
 
-O **Y** da capa começa com dois traços. Uso curvas de Bézier para desenhá-los, monto a malha em **Three.js** e crio os reflexos do metal com um **shader em GLSL**.
+No Skemora, duas visualizações 3D com espaçamentos diferentes geravam o mesmo link. Com a [correção que enviei](https://github.com/kaushikharsh99/skemora/pull/147), quem abre o link vê o espaçamento que você escolheu.
 
 ## Tecnologias
 
@@ -55,7 +55,7 @@ No meu teste, o `scan` listou `portfolio.bak` junto com `draft.tmp`. Bastou uma 
 | [Portfólio](https://ygorfolio.vercel.app/) | [Donington 1993](https://ygorfolio.vercel.app/prototipos/donington/) |
 | :--- | :--- |
 | [![Assinatura 3D com a malha visível](assets/portfolio.jpg)](https://ygorfolio.vercel.app/) | [![Rosto de Senna revelado por trás do capacete](assets/donington.jpg)](https://ygorfolio.vercel.app/prototipos/donington/) |
-| **Three.js · GLSL**<br>Ative **Ver construção** e gire a malha 3D da minha assinatura. | **SVG · Rolagem**<br>Role a página e siga a primeira volta de Senna na pista. Estudo não oficial. |
+| **Three.js · GLSL**<br>Desenhei o **Y** da capa com curvas de Bézier. Ative **Ver construção** para girar a malha 3D. | **SVG · Rolagem**<br>Role a página e siga a primeira volta de Senna na pista. Estudo não oficial. |
 
 ## Crimtane
 

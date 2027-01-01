@@ -1,4 +1,4 @@
-The cover uses Ygor Barbosa's 3D signature. Project images show his portfolio, Donington 1993 (an unofficial interactive study) and the Crimtane preview.
+The cover connects the period in Ygor Barbosa’s name to his 3D signature with a Git branch diagram. Project images show his portfolio, Donington 1993 (an unofficial interactive study) and the Crimtane preview.
 
 - Cover type: Inter and Instrument Serif. See the two OFL notices in this directory.
 - BloodCleaner: [original project cover](https://github.com/ygorxwzs-ui/bloodcleaner/blob/main/assets/cover.png) by Ygor Barbosa, with [Lucide icons](https://github.com/ygorxwzs-ui/bloodcleaner/blob/main/assets/icons/LICENSE.txt).
